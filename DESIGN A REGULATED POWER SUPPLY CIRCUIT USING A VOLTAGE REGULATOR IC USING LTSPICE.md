@@ -11,7 +11,7 @@
 
 
 ## Graph
-![WhatsApp Image 2025-11-23 at 16 41 55_928e9555](https://github.com/user-attachments/assets/d615bef1-eb3d-4baf-8b00-8598025895c8)
+![WhatsApp Image 2025-11-27 at 14 53 59_ef03dbe4](https://github.com/user-attachments/assets/777ca1ad-4254-4065-9cbc-2204040a64d6)
 
 
 
